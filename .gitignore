@@ -1,0 +1,10 @@
+# Local server files
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Project notes
+implementation_plan.md
+task.md
+walkthrough.md
+*.log
