@@ -8,3 +8,11 @@ implementation_plan.md
 task.md
 walkthrough.md
 *.log
+
+.vercel
+
+# Excluded personal / internal files
+admin.html
+admin.css
+appointment_letter.html
+experience_letter_tirumala.html

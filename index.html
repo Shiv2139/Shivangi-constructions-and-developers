@@ -280,14 +280,14 @@
                         <form id="contact-form" class="contact-form">
                             <div class="form-row">
                                 <div class="form-group">
-                                    <input type="text" placeholder="Full Name" required>
+                                    <input type="text" id="contact-name" name="name" placeholder="Full Name" required>
                                 </div>
                                 <div class="form-group">
-                                    <input type="tel" placeholder="Phone Number" required>
+                                    <input type="tel" id="contact-phone" name="phone" placeholder="Phone Number" required>
                                 </div>
                             </div>
                             <div class="form-group">
-                                <select required>
+                                <select id="contact-service" name="service" required>
                                     <option value="" disabled selected>Select Service</option>
                                     <option value="commercial">Commercial Development</option>
                                     <option value="residential">Residential Construction</option>
@@ -296,7 +296,7 @@
                                 </select>
                             </div>
                             <div class="form-group">
-                                <textarea placeholder="Describe your project" rows="4" required></textarea>
+                                <textarea id="contact-description" name="description" placeholder="Describe your project" rows="4" required></textarea>
                             </div>
                             <button type="submit" class="btn btn-primary btn-block">Submit Inquiry</button>
                         </form>
@@ -317,6 +317,7 @@
                     <a href="#about">About</a>
                     <a href="#projects">Projects</a>
                     <a href="#services">Services</a>
+                    <a href="admin.html" target="_blank" class="admin-link-footer"><i class="fas fa-lock"></i> Admin Panel</a>
                 </div>
                 <p>&copy; 2026 Shivangi Constructions and Developers. All Rights Reserved.</p>
                 <p class="owner-tag">Project Led by Mr. SuryaPratap Singh</p>
@@ -324,6 +325,8 @@
         </div>
     </footer>
 
+    <!-- Supabase JS Client -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
     <script src="script.js"></script>
 </body>
 </html>
